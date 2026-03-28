@@ -1,4 +1,5 @@
-# Ma présentation
+# Présentation
 
-Je suis étudiant(e) en L3 GLSI à l'ESP/UCAD.
-Ce dépôt me sert à apprendre Git.
+Je m'appelle Mame Penda FALL.
+Je suis en train d'apprendre Git et GitHub.
+
